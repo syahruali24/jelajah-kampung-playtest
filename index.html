@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#e99556" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='86'%3E%F0%9F%8F%A1%3C/text%3E%3C/svg%3E" />
+  <title>Jelajah Kampung 3D</title>
+  <script type="module" crossorigin src="./assets/index-BKp_KV0w.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DXVUXS4W.css">
+</head>
+<body>
+  <main id="game"><div id="canvas-wrap"></div>
+    <div id="menu" class="screen"><div class="panel intro"><div class="eyebrow">SEBUAH PETUALANGAN SANTAI</div><h1>Jelajah<br><span>Kampung</span></h1><p>Senja yang hangat, jalan setapak, dan cerita kecil menanti di setiap sudut.</p><div class="controls-hint">WASD untuk berjalan <span>•</span> Seret mouse untuk melihat</div><button id="start">Mulai Jelajah</button></div></div>
+    <section id="hud" class="hidden"><div class="topbar"><div class="brand">🏡 <b>Jelajah Kampung</b></div><div class="stats"><span>🪙 <b id="coins">0</b></span><span>🥭 <b id="mangga">0</b></span><span>◷ <b id="time">00:00</b></span><button id="mute-btn" aria-label="Bisukan suara">♫</button></div></div><div class="quest-card"><div class="quest-title">JURNAL PERJALANAN</div><div id="quests"></div></div><div class="compass"><span>UTARA</span><div id="compass-arrow">▲</div></div><div id="prompt" class="prompt hidden"></div><div id="dialogue" class="dialogue hidden"></div><div class="hint-bottom">WASD / ↑↓←→ berjalan <span>•</span> Seret untuk melihat</div></section>
+    <div id="touch-ui"><div id="stick-zone"><div id="stick-base"><div id="stick-knob"></div></div></div><div class="look-hint">GESER UNTUK MELIHAT</div></div>
+    <div id="toast" class="toast"></div>
+    <div id="complete" class="screen hidden"><div class="panel finish"><div class="finish-icon">🌅</div><div class="eyebrow">PERJALANAN SELESAI</div><h2>Kampung<br>dijelajahi!</h2><p>Terima kasih sudah mampir dan menyapa warga.</p><div class="final-stats" id="final-stats"></div><button id="restart">Jelajah Lagi</button></div></div>
+  </main>
+</body></html>
